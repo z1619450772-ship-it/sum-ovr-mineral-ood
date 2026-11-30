@@ -1,0 +1,49 @@
+{
+  "prepared_date": "2026-11-30",
+  "status": "local_review_artifact_validated",
+  "remote_repository_created_during_preparation": false,
+  "remote_upload_performed_during_preparation": false,
+  "planned_owner": "z1619450772-ship-it",
+  "planned_repository": "sum-ovr-mineral-ood",
+  "planned_visibility": "private",
+  "synthetic_tests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "metric_replay": {
+    "status": "passed",
+    "conditions": 156,
+    "metric_checks": 2964,
+    "aggregate_checks": 3132,
+    "models_loaded": false,
+    "images_opened": false,
+    "thresholds_changed": false,
+    "interpretation": "replay of already-consumed scores; not new independent validation"
+  },
+  "synthetic_inference_portability": [
+    {
+      "seed": 2027,
+      "synthetic_only": true,
+      "output_equal": true,
+      "score_abs_delta": 0.0,
+      "threshold_equal": true
+    },
+    {
+      "seed": 3407,
+      "synthetic_only": true,
+      "output_equal": true,
+      "score_abs_delta": 0.0,
+      "threshold_equal": true
+    }
+  ],
+  "dataset_manifest": {
+    "entries": 167637,
+    "images_read": false
+  },
+  "source_experiment_modified": false,
+  "new_training_run": false,
+  "known_secret_or_private_path_patterns_found": false,
+  "security_scan_is_complete_guarantee": false,
+  "publication_license_finalized": false,
+  "stageA_portable_retraining_verified": false
+}

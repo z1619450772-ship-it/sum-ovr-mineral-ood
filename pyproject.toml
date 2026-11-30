@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sum-ovr-mineral-ood"
+version = "0.1.0"
+description = "Auditable long-tailed mineral photograph open-set recognition"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<2", "torch>=2.2", "torchvision>=0.17", "timm>=1.0", "Pillow>=10", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

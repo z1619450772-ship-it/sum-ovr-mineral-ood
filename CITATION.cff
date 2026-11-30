@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "This record identifies a software review artifact, not a published journal article. Finalize the manuscript author list and publication metadata before submission."
+type: software
+title: "Sum-OvR: Long-tailed mineral photograph open-set recognition"
+version: "0.1.0"
+authors:
+  - name: "z1619450772-ship-it"
+abstract: "Frozen-model inference, locked per-image evidence, and metric replay for 36-known-label mineral photograph open-set recognition."
+keywords:
+  - mineral recognition
+  - open-set recognition
+  - out-of-distribution detection
+  - long-tailed learning

@@ -1,0 +1,26 @@
+{
+  "adapters": [
+    {
+      "teacher_seed": 2027,
+      "file": "checkpoints/adapters/seed2027.pt",
+      "sha256": "9356b3e6cb2ba22d247c7dbdddf24f45a605ea6496d906480f337b10977bd21c",
+      "threshold": 0.20473609864711778,
+      "teacher_source_sha256": "645d9aede0b2a22f8cd518cde5e2d58f3e99eda00877cdedadf90263af4980c8",
+      "detector_source_sha256": "d1e01fcddc293f38bdb2289adefa07826586bc222424f97f0c145bb356eb3bdc"
+    },
+    {
+      "teacher_seed": 3407,
+      "file": "checkpoints/adapters/seed3407.pt",
+      "sha256": "dc42b71b76f406b88a0abbd57d1227d79339cfe48f4ad4231fe12bbf0360faff",
+      "threshold": 0.21000033617019653,
+      "teacher_source_sha256": "b1846748d4cbf7e8b648193a6a708022ffc7743c3e8bdf583789ad533f4561bc",
+      "detector_source_sha256": "d1bf0aa3a71f844fce9fe27f34f57a38f16d1109d0d9c0ef957fd14416a65876"
+    }
+  ],
+  "pretrained": {
+    "filename": "dinov2_vitb14_pretrain.pth",
+    "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73",
+    "included": false
+  },
+  "redistribution_license_assigned": false
+}

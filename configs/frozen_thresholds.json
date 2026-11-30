@@ -1,0 +1,216 @@
+{
+  "original": {
+    "2027": {
+      "id_msp": {
+        "original_ID95": 0.45533544421195987,
+        "strict_ID95": 0.45531586706638344
+      },
+      "id_maxlogit": {
+        "original_ID95": 6.9115602493286135,
+        "strict_ID95": 6.91103527545929
+      },
+      "id_energy": {
+        "original_ID95": 7.497712135314942,
+        "strict_ID95": 7.496049714088441
+      },
+      "id_knn50": {
+        "original_ID95": -1.0088005781173706,
+        "strict_ID95": -1.0089309036731717
+      },
+      "id_mahalanobis_lw": {
+        "original_ID95": -1140.9285334704514,
+        "strict_ID95": -1140.7260085854377
+      },
+      "id_vim512": {
+        "original_ID95": -6.714224632577729,
+        "strict_ID95": -6.7184537421378705
+      },
+      "equal_knn50": {
+        "original_ID95": -0.07535953521728515,
+        "strict_ID95": -0.07536233067512513
+      },
+      "equal_mahalanobis_lw": {
+        "original_ID95": -1135.6908321972521,
+        "strict_ID95": -1135.5551669663512
+      },
+      "equal_complete_uni100": {
+        "original_ID95": 0.20473609864711778,
+        "strict_ID95": 0.20435614511370664
+      },
+      "equal_idonly": {
+        "original_ID95": 0.3342782139778139,
+        "strict_ID95": 0.33405103236436845
+      },
+      "equal_sum": {
+        "original_ID95": 0.24975840747356423,
+        "strict_ID95": 0.24901582300663028
+      },
+      "equal_uniform_only_uni100": {
+        "original_ID95": 0.4094324529170991,
+        "strict_ID95": 0.4092210412025452
+      },
+      "last_sum": {
+        "original_ID95": 0.18329927325248727,
+        "strict_ID95": 0.18387337401509296
+      },
+      "last_complete_uni100": {
+        "original_ID95": 0.18492605686187746,
+        "strict_ID95": 0.1854114867746831
+      },
+      "equal_oe_uni100_msp": {
+        "original_ID95": 0.16825978457927707,
+        "strict_ID95": 0.16758308634161953
+      },
+      "equal_oe_uni100_energy": {
+        "original_ID95": 3.8595728874206543,
+        "strict_ID95": 3.8597171306610107
+      }
+    },
+    "3407": {
+      "id_msp": {
+        "original_ID95": 0.46107402443885814,
+        "strict_ID95": 0.46131333708763134
+      },
+      "id_maxlogit": {
+        "original_ID95": 7.004313659667969,
+        "strict_ID95": 7.014309263229372
+      },
+      "id_energy": {
+        "original_ID95": 7.605599308013916,
+        "strict_ID95": 7.604877972602845
+      },
+      "id_knn50": {
+        "original_ID95": -1.0170924663543701,
+        "strict_ID95": -1.0171447813510892
+      },
+      "id_mahalanobis_lw": {
+        "original_ID95": -1126.7500518164097,
+        "strict_ID95": -1126.3782678533382
+      },
+      "id_vim512": {
+        "original_ID95": -6.700194852248795,
+        "strict_ID95": -6.700727396317742
+      },
+      "equal_knn50": {
+        "original_ID95": -0.0759575843811035,
+        "strict_ID95": -0.07597939372062683
+      },
+      "equal_mahalanobis_lw": {
+        "original_ID95": -1125.9763451758006,
+        "strict_ID95": -1125.5087885800983
+      },
+      "equal_complete_uni100": {
+        "original_ID95": 0.21000033617019653,
+        "strict_ID95": 0.209938004612923
+      },
+      "equal_idonly": {
+        "original_ID95": 0.3395726859569551,
+        "strict_ID95": 0.3393519014120103
+      },
+      "equal_sum": {
+        "original_ID95": 0.24787035584449768,
+        "strict_ID95": 0.2473773375153542
+      },
+      "equal_uniform_only_uni100": {
+        "original_ID95": 0.4130572319030764,
+        "strict_ID95": 0.4121254876255989
+      },
+      "last_sum": {
+        "original_ID95": 0.16876601278781891,
+        "strict_ID95": 0.1687977209687233
+      },
+      "last_complete_uni100": {
+        "original_ID95": 0.1807973593473436,
+        "strict_ID95": 0.18140007331967362
+      },
+      "equal_oe_uni100_msp": {
+        "original_ID95": 0.17310341000556959,
+        "strict_ID95": 0.1734363064169884
+      },
+      "equal_oe_uni100_energy": {
+        "original_ID95": 3.752145576477051,
+        "strict_ID95": 3.752468550205231
+      }
+    },
+    "2026": {
+      "resnet_msp": {
+        "original_ID95": 0.3777359426021576,
+        "strict_ID95": 0.377738893032074
+      },
+      "resnet_energy": {
+        "original_ID95": -2.523013734817505,
+        "strict_ID95": -2.5251630425453175
+      },
+      "m14_nested": {
+        "original_ID95": -5.688064213140799,
+        "strict_ID95": -5.519885085526743
+      },
+      "m14_literal": {
+        "original_ID95": -0.5,
+        "strict_ID95": -0.5
+      }
+    }
+  },
+  "append": {
+    "2027": {
+      "strong_bindisc_bce": {
+        "original_ID95": -0.26890673041343627,
+        "strict_ID95": -0.2796698510646716
+      },
+      "strong_bindisc_bce_prior_norm": {
+        "original_ID95": -0.3714602768421134,
+        "strict_ID95": -0.37750039249658557
+      },
+      "strong_bindisc_mlp36": {
+        "original_ID95": 0.7489044427871727,
+        "strict_ID95": 0.7444605827331594
+      },
+      "strong_bindisc_mlp36_prior_norm": {
+        "original_ID95": 0.6198311567306521,
+        "strict_ID95": 0.6204706788063052
+      },
+      "strong_energy_gap2_l010": {
+        "original_ID95": 4.560578441619875,
+        "strict_ID95": 4.56478719711304
+      },
+      "strong_energy_gap2_l010_prior_norm": {
+        "original_ID95": 4.456660175323487,
+        "strict_ID95": 4.456403136253357
+      },
+      "strong_imood_logit_adjust_l050": {
+        "original_ID95": -1.3918084144592275,
+        "strict_ID95": -1.4148310661315906
+      }
+    },
+    "3407": {
+      "strong_bindisc_bce": {
+        "original_ID95": -0.23674920797347904,
+        "strict_ID95": -0.2503069877624507
+      },
+      "strong_bindisc_bce_prior_norm": {
+        "original_ID95": -0.3349857687950128,
+        "strict_ID95": -0.33605388700962013
+      },
+      "strong_bindisc_mlp36": {
+        "original_ID95": 0.23127709031105095,
+        "strict_ID95": 0.22891134023667228
+      },
+      "strong_bindisc_mlp36_prior_norm": {
+        "original_ID95": 0.17122408151626634,
+        "strict_ID95": 0.1721962809562688
+      },
+      "strong_energy_gap2_l010": {
+        "original_ID95": 4.299717044830323,
+        "strict_ID95": 4.299502444267273
+      },
+      "strong_energy_gap2_l010_prior_norm": {
+        "original_ID95": 4.134573173522949,
+        "strict_ID95": 4.133927178382874
+      },
+      "strong_imood_logit_adjust_l050": {
+        "original_ID95": -1.3577597141265867,
+        "strict_ID95": -1.368804657459255
+      }
+    }
+  }
+}

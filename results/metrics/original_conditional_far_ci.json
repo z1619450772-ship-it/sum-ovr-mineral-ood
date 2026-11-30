@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 2027,
+    "reference": "id_energy",
+    "method": "equal_complete_uni100",
+    "delta_macro_far_reference_minus_candidate": 0.549109929863865,
+    "ci95": [
+      0.5306039696728644,
+      0.5683706359311398
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "seed": 2027,
+    "reference": "equal_oe_uni100_msp",
+    "method": "equal_complete_uni100",
+    "delta_macro_far_reference_minus_candidate": 0.4140985872576036,
+    "ci95": [
+      0.39718708434489397,
+      0.4319514374836093
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "seed": 2027,
+    "reference": "equal_sum",
+    "method": "equal_complete_uni100",
+    "delta_macro_far_reference_minus_candidate": 0.10511738578807399,
+    "ci95": [
+      0.09267038274298105,
+      0.1183499112993398
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "seed": 3407,
+    "reference": "id_energy",
+    "method": "equal_complete_uni100",
+    "delta_macro_far_reference_minus_candidate": 0.5124138950502016,
+    "ci95": [
+      0.4933800799040538,
+      0.5320707068871726
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "seed": 3407,
+    "reference": "equal_oe_uni100_msp",
+    "method": "equal_complete_uni100",
+    "delta_macro_far_reference_minus_candidate": 0.4167779984164369,
+    "ci95": [
+      0.39862484495422396,
+      0.4344295706066642
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "seed": 3407,
+    "reference": "equal_sum",
+    "method": "equal_complete_uni100",
+    "delta_macro_far_reference_minus_candidate": 0.1143599609072414,
+    "ci95": [
+      0.10131325536193711,
+      0.12713703432437615
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  }
+]

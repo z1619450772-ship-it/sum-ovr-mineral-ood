@@ -1,0 +1,281 @@
+{
+  "schema": "review-package-v1",
+  "prepared_date": "2026-11-30",
+  "planned_visibility": "private",
+  "original_runs": [
+    {
+      "run_id": "8b575a6699834599",
+      "completion_sha256": "ef13008d99c5f217cd9603e9e1c10fd37fee6a56c2698bb58713bad7634d2d66"
+    },
+    {
+      "run_id": "29078070cef34066",
+      "completion_sha256": "3a984277980609b202145bb4a55bb408ba71c4b9955d10b1bf078a2c9ab84b34"
+    }
+  ],
+  "original_manifest_sha256": "58e264d7ea28f50a5f76eaaef9af42ffb7086b106530ae919480afedb36aa59d",
+  "original_fingerprint_csv_sha256": "af26314c736629377d25605ef35469cc3759ecb5a0698d260c42fe6eec081e0d",
+  "copied_files": [
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed2027/scores/threshold_id.npz",
+      "destination": "results/scores/original/seed2027/threshold_id.npz",
+      "sha256": "684c0c1e0566a477ebd5537211b439cb7fd8274a853839dc47ed32efe05773c2"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed2027/scores/test_id.npz",
+      "destination": "results/scores/original/seed2027/test_id.npz",
+      "sha256": "c6208532bc1daac83215340f45c274df0a224475c19316da4db1570e4eafe92c"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed2027/scores/ood_test.npz",
+      "destination": "results/scores/original/seed2027/ood_test.npz",
+      "sha256": "d3d40a156c3100e857a4670614f34509154e93b7c3259e4f8b31e9248ed071ac"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed3407/scores/threshold_id.npz",
+      "destination": "results/scores/original/seed3407/threshold_id.npz",
+      "sha256": "bae7424ac08330e33e60c4c558698482669376b2995c87cf7094249044c4b58a"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed3407/scores/test_id.npz",
+      "destination": "results/scores/original/seed3407/test_id.npz",
+      "sha256": "67378c10609a8593ee15dfc8134266f7dcdf4f890ddf1da56a92cdecf2493860"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed3407/scores/ood_test.npz",
+      "destination": "results/scores/original/seed3407/ood_test.npz",
+      "sha256": "0e7308197cebb55ce11be7641aceddb2f39a4fffbd6c2419003e914eb984bc9d"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed2026/scores/threshold_id.npz",
+      "destination": "results/scores/original/seed2026/threshold_id.npz",
+      "sha256": "81656e619f391ee5e6014b602428ab0755759eecfd8999b39829584a92838c2e"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed2026/scores/test_id.npz",
+      "destination": "results/scores/original/seed2026/test_id.npz",
+      "sha256": "97d0867021033a5a11202f4aa8e78db0519f8062fb505511da38fd256a6e0d0b"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/seed2026/scores/ood_test.npz",
+      "destination": "results/scores/original/seed2026/ood_test.npz",
+      "sha256": "568e7028fdbad24444bf07de54e929d2922295ed0cf49c3792fceae8d1f380a3"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/per_seed_metrics.csv",
+      "destination": "results/metrics/original_per_seed_metrics.csv",
+      "sha256": "f690f6992197f5424f85549afffac0cd6a41559d35b6f118a2b444900008924b"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/conditional_far_ci.json",
+      "destination": "results/metrics/original_conditional_far_ci.json",
+      "sha256": "8200a5eea83b4c93b5d3aa52e8ec28b5092f1f48c04cb34706006e8f44017af3"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/seed2027/scores/threshold_id.npz",
+      "destination": "results/scores/append/seed2027/threshold_id.npz",
+      "sha256": "8177ed047e04942bd71fe26f979f9627239435cbb9c09e00eae1d511418815ed"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/seed2027/scores/test_id.npz",
+      "destination": "results/scores/append/seed2027/test_id.npz",
+      "sha256": "3581a7792c40a96317346143970cbc606672393683d3d9e61ec4692f8a627f01"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/seed2027/scores/ood_test.npz",
+      "destination": "results/scores/append/seed2027/ood_test.npz",
+      "sha256": "ac68644903dd7810dc4a2d32e274089263b5561f597b21d22f9aea4882dda605"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/seed3407/scores/threshold_id.npz",
+      "destination": "results/scores/append/seed3407/threshold_id.npz",
+      "sha256": "8db174673cc93c50db14c8ecf8c84a6113936fc753ac46f40ffea477f385b946"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/seed3407/scores/test_id.npz",
+      "destination": "results/scores/append/seed3407/test_id.npz",
+      "sha256": "80e34797860240290118476949295573396a8f83676b8da3f9d9253c900804df"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/seed3407/scores/ood_test.npz",
+      "destination": "results/scores/append/seed3407/ood_test.npz",
+      "sha256": "6e776c26f6b9f1e264a8c366182a88b714967b51f92ec4f0297e0238cfd2bff3"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/combined_per_seed_metrics.csv",
+      "destination": "results/metrics/combined_per_seed_metrics.csv",
+      "sha256": "cba49ea0d50598ea4a5e8fac0586f9ce105899cef1ab3b0fa1ec2cfdd40298cb"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/combined_summary.csv",
+      "destination": "results/metrics/combined_summary.csv",
+      "sha256": "fc3e55cac34affcd9b8dac695fd0238d6d87f7809d5d1a2b71cb9c7ca7dafa45"
+    },
+    {
+      "source": "results/strong_final_append_v1/29078070cef34066/conditional_far_ci.json",
+      "destination": "results/metrics/append_conditional_far_ci.json",
+      "sha256": "2555dcf5948d4318aec7db2564a4833501d5215baa1adc1e5f4a7303cb1f855a"
+    },
+    {
+      "source": "results/final_evaluation_v1/8b575a6699834599/cohort_membership.csv",
+      "destination": "data/audit/cohort_membership.csv",
+      "sha256": "73c303d99a3e1d696bbccfab18d6d0b9cf5ab98c0387bc150082253160e9eb69"
+    },
+    {
+      "source": "results/automatic_data_audit_v1/fc84aba40c16846d/exact_byte_pairs.csv",
+      "destination": "data/audit/exact_byte_pairs.csv",
+      "sha256": "2e8674343abfa72569560c343bbef61a660612d393f9d72276382f2bedad4f8e"
+    },
+    {
+      "source": "results/automatic_data_audit_v1/fc84aba40c16846d/phash_radius4_candidates.csv",
+      "destination": "data/audit/phash_radius4_candidates.csv",
+      "sha256": "9542e94fe3423aa150d99d5c8719ca18ad971ef5a091e4b5f959dd9574dbb383"
+    },
+    {
+      "source": "results/automatic_data_audit_v1/fc84aba40c16846d/image_errors.csv",
+      "destination": "data/audit/image_errors.csv",
+      "sha256": "40fff15d58f04a67935e2f867b55e89ce8b6f63cc50dbd6c576c232e22fb90fd"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T1_正文主对比.csv",
+      "destination": "results/tables/main_comparison.csv",
+      "sha256": "f4623921d9a57ccc112890fe94279e9d1153c99b0a64b86ba44b41b80bbe5c40"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T2_正式全部方法.csv",
+      "destination": "results/tables/all_methods_original.csv",
+      "sha256": "ea628edcb204e52e52ee2d72d7138dc5d8e7051cacae9e3c6c90e5e167e9b5cd"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T3_正式逐种子.csv",
+      "destination": "results/tables/per_seed_original.csv",
+      "sha256": "8eaacdec821eea5f7209b6ec8f16ce8eaba4f6afaeaad994be1c8be197eee6dd"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T4_联合156条件.csv",
+      "destination": "results/tables/all_conditions.csv",
+      "sha256": "b894d135c408b9406d5b4cc3fa604e9348ec9ac3004ba53baf810b0691b844fc"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T5_新增分数敏感性.csv",
+      "destination": "results/tables/score_sensitivity.csv",
+      "sha256": "3f70107ac5a126c11817ae680ef437fe3260161caeaba4266b314854d2f666fa"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T6_质量敏感性.csv",
+      "destination": "results/tables/quality_sensitivity.csv",
+      "sha256": "bf4312a0bf150f6cdbf18d36fd78e141e5eff6aa1d6c0ad154191fa0dda84465"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T7_配对条件区间.csv",
+      "destination": "results/tables/conditional_far_intervals.csv",
+      "sha256": "83207edf95b972cb404b475a7069a7ea860283c875458315c0faa24f0b680683"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T8_相对原主方法差值.csv",
+      "destination": "results/tables/paired_effects.csv",
+      "sha256": "c12769be424aad34dbc12d0737ef0e3d86136682672777e3d1574fe2d90120d7"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/T9_逐类别联合.csv",
+      "destination": "results/tables/per_class.csv",
+      "sha256": "c360f96937f9725598e43bc2e72801ace816a3e3f685da4ae4369fcc9d1d4758"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/D1_强基线开发.csv",
+      "destination": "results/tables/development_summary.csv",
+      "sha256": "81deb673e3fd4fd3186a0692e8f38aca53cf29adb24be2fefe95795f9e53af7a"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/D2_开发预算50_75_100.csv",
+      "destination": "results/tables/budget_summary.csv",
+      "sha256": "7f92fe45c15ba761b3f02332622ad6c804efb7f436735b249ddff7983f69a9fe"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/D3_开发260条件.csv",
+      "destination": "results/tables/development_conditions.csv",
+      "sha256": "21bfb34f7b0db23365b3432ec775869ce0e0f55c6963fd190bee5f06b88de434"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/D4_预算240条件.csv",
+      "destination": "results/tables/budget_conditions.csv",
+      "sha256": "3e78efb68f40b2147ac292c97db678e074363b6989ba02ce229c594814dfc282"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/tables/D5_正式头末段损失.csv",
+      "destination": "results/tables/training_tail_diagnostics.csv",
+      "sha256": "bf082efc53c0fc6bfa10950e04890eaa3b0d6bfdbac7f6d1fa6229a452c42662"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/强基线补充_论文数据.xlsx",
+      "destination": "results/manuscript_tables.xlsx",
+      "sha256": "f19d9d48669f72a62be0460d153822f4104406c4d6cbd41dde473d3ddbb82be0"
+    },
+    {
+      "source": "paper/manuscript_comparison_update_20261130/正文主表.tex",
+      "destination": "results/main_comparison.tex",
+      "sha256": "cf762c85f4e9acd324c621da2aa8ba4aa4e639d3f2446e311546a4a9d14d4803"
+    },
+    {
+      "source": "src/mineral_ftof/lora.py",
+      "destination": "reference/original/src/mineral_ftof/lora.py",
+      "sha256": "1ec40317bd80586f34b039dd278b39c7dc638c3ab203bcaf9e48f908718514e1"
+    },
+    {
+      "source": "src/mineral_ftof/ovr.py",
+      "destination": "reference/original/src/mineral_ftof/ovr.py",
+      "sha256": "debe5ca9cf9abf99c551d1624a595c8131e17b26f2266201e212dc1c949266a7"
+    },
+    {
+      "source": "src/mineral_ftof/submission_eval.py",
+      "destination": "reference/original/src/mineral_ftof/submission_eval.py",
+      "sha256": "0f22d3e0141ed2a9b00a33e15e27dd4b4b85b4a293d491237e8210d1b5f2c4cd"
+    },
+    {
+      "source": "supplements/xmix_v1/xmix_method.py",
+      "destination": "reference/original/supplements/xmix_v1/xmix_method.py",
+      "sha256": "0318c1f67c279f208130c65294efbe0ebf7fe9ba3dc45caa4ab1d3202803ecc2"
+    },
+    {
+      "source": "supplements/sumovr_boundary_v1/method.py",
+      "destination": "reference/original/supplements/sumovr_boundary_v1/method.py",
+      "sha256": "0ec212b888fcacdbac321885bfeeaf85822b53922c8a65cec940e420e470d052"
+    },
+    {
+      "source": "supplements/weight_sensitivity_v1/weight_method.py",
+      "destination": "reference/original/supplements/weight_sensitivity_v1/weight_method.py",
+      "sha256": "8d3ec2eadfac8851ec189318f6e5d231a9541892b5dad0304bdf088cc607cf99"
+    },
+    {
+      "source": "supplements/strong_baselines_v1/baseline_methods.py",
+      "destination": "reference/original/supplements/strong_baselines_v1/baseline_methods.py",
+      "sha256": "88c50ea71ad03d5a229f3aad9c25ac26b25068c53ac6500bf13a4555ef1fba4a"
+    },
+    {
+      "source": "scripts/sumovr_training.py",
+      "destination": "reference/original/scripts/sumovr_training.py",
+      "sha256": "4d18f8dc985aa0ec1b0ccd464ebb7f35645146cadb132111fd6de8e6e1ec2027"
+    },
+    {
+      "source": "scripts/run_ovr_formal.py",
+      "destination": "reference/original/scripts/run_ovr_formal.py",
+      "sha256": "e02f6676a87ba67124c779cdeddfade1ae809b2e2f4eb76026a3d7b35ced05dd"
+    },
+    {
+      "source": "src/mineral_ftof/lora.py",
+      "destination": "src/sumovr/lora.py",
+      "sha256": "1ec40317bd80586f34b039dd278b39c7dc638c3ab203bcaf9e48f908718514e1"
+    }
+  ],
+  "generated_code": "Selected AST bodies and documented portable wrappers, verified against focused source snapshots",
+  "excluded": [
+    "raw photos",
+    "feature tensors",
+    "base DINOv2 weights",
+    "optimizer checkpoints",
+    "private settings",
+    "credentials",
+    "conversation logs",
+    "third-party paper PDFs",
+    "old manuscript drafts"
+  ]
+}

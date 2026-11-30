@@ -1,0 +1,37 @@
+{
+  "images_expected": 167637,
+  "images_audited": 167637,
+  "decoded_ok": 167636,
+  "image_errors": 1,
+  "historical_cache_compared": 117957,
+  "historical_cache_mismatches": 0,
+  "exact_bytes": {
+    "pairs": 18,
+    "cross_role_pairs": 0,
+    "cross_label_pairs": 0,
+    "distinct_paths": 36
+  },
+  "exact_RGB_pixels": {
+    "pairs": 18,
+    "cross_role_pairs": 0,
+    "cross_label_pairs": 0,
+    "distinct_paths": 36
+  },
+  "phash_radius4_candidates": {
+    "pairs": 1369,
+    "cross_role_pairs": 623,
+    "cross_label_pairs": 933,
+    "distinct_paths": 1608
+  },
+  "same_label_filename_group_cross_role": 0,
+  "label_name_sets_disjoint": true,
+  "human_review_performed": false,
+  "geological_ontology_verified": false,
+  "physical_specimen_independence_verified": false,
+  "image_licensing_verified": false,
+  "final_test_scored": false,
+  "neural_training": false,
+  "model_forward": false,
+  "automatic_integrity_passed": false,
+  "near_duplicate_free_claim_supported": false
+}

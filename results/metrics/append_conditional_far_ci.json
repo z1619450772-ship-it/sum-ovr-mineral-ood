@@ -1,0 +1,106 @@
+[
+  {
+    "teacher_seed": 2027,
+    "reference": "strong_bindisc_bce",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.0718500680933838,
+    "ci95": [
+      0.060890792381470715,
+      0.08409124325476433
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "teacher_seed": 2027,
+    "reference": "strong_bindisc_mlp36",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.0659638122140376,
+    "ci95": [
+      0.05473380481791583,
+      0.07781874676224676
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "teacher_seed": 2027,
+    "reference": "strong_energy_gap2_l010",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.07929063801407336,
+    "ci95": [
+      0.06802614302301155,
+      0.09099569897313114
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "teacher_seed": 2027,
+    "reference": "strong_imood_logit_adjust_l050",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.06935477362955153,
+    "ci95": [
+      0.058516919989477695,
+      0.08100459260041563
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "teacher_seed": 3407,
+    "reference": "strong_bindisc_bce",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.06916421001817004,
+    "ci95": [
+      0.05824727538448471,
+      0.08022194235668853
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "teacher_seed": 3407,
+    "reference": "strong_bindisc_mlp36",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.07310123967816042,
+    "ci95": [
+      0.06061944624751194,
+      0.08579573980469006
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "teacher_seed": 3407,
+    "reference": "strong_energy_gap2_l010",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.06954216931210909,
+    "ci95": [
+      0.05899669593707056,
+      0.07999576196056869
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  },
+  {
+    "teacher_seed": 3407,
+    "reference": "strong_imood_logit_adjust_l050",
+    "candidate": "equal_complete_uni100",
+    "interpretation": "positive means baseline FAR minus original main FAR",
+    "delta_macro_far_reference_minus_candidate": 0.06499114391626055,
+    "ci95": [
+      0.05462239703916505,
+      0.07571498755008951
+    ],
+    "replicates": 2000,
+    "scope": "descriptive paired class-stratified filename-group bootstrap; fixed model and thresholds; no multiplicity adjustment"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "backbone": "DINOv2-B/14, no registers",
+  "image_size": 224,
+  "feature_dim": 768,
+  "layers": 12,
+  "lora": {
+    "blocks_1based": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "targets": [
+      "q",
+      "v"
+    ],
+    "rank": 16,
+    "alpha": 16,
+    "dropout": 0.05
+  },
+  "stageA": {
+    "budget_epochs": 8,
+    "selected_epochs": {
+      "2027": 7,
+      "3407": 7
+    },
+    "training_roles": [
+      "train_id"
+    ],
+    "selection_role": "calibration_id"
+  },
+  "stageB": {
+    "epochs": 50,
+    "batch_size_ID": 256,
+    "batch_size_Aux": 256,
+    "head_seed": 3407,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "absolute_weight": 0.2,
+    "uniform_weight": 1.0,
+    "auxiliary_sampling": "class balanced with replacement"
+  },
+  "naming": "original frozen last-layer Teacher",
+  "acceptance": "max sigmoid expert >= own fixed Threshold-ID threshold",
+  "role_counts": {
+    "threshold_id": 5609,
+    "train_id": 90770,
+    "test_id": 11492,
+    "calibration_id": 5698,
+    "train_aux": 21489,
+    "ood_test": 32579
+  },
+  "historical_test_access": true,
+  "independent_external_test": false
+}

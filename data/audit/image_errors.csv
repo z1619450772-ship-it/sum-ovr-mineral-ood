@@ -1,0 +1,2 @@
+path,role,label,status,error
+Test_OOD/Goethite/2121.jpg,ood_test,Goethite,error,OSError: image file is truncated (53 bytes not processed)

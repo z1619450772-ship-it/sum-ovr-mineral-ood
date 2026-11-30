@@ -1,0 +1,33 @@
+﻿method_label,teacher_seed,method,component,epochs41_45_mean,epochs46_50_mean,relative_change,interpretation
+BinDisc,2027,bindisc_bce,loss,0.4632230306846995,0.4551236640399611,-0.0174848099257211,training diagnostics only; not a convergence guarantee
+BinDisc,2027,bindisc_bce,classification_loss,0.37413414910645554,0.3668811387579206,-0.019386122239462233,training diagnostics only; not a convergence guarantee
+BinDisc,2027,bindisc_bce,detection_loss,0.1781777639833974,0.17648505036260043,-0.009500139540165708,training diagnostics only; not a convergence guarantee
+BinDisc,2027,bindisc_bce,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,2027,bindisc_mlp36,loss,0.4196537409366017,0.41002244222332057,-0.02295058466960298,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,2027,bindisc_mlp36,classification_loss,0.37413414910645554,0.3668811387579206,-0.019386122239462233,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,2027,bindisc_mlp36,detection_loss,0.09103918394152548,0.08628260749536501,-0.05224757340988051,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,2027,bindisc_mlp36,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee
+Energy-bounded,2027,energy_gap2_l010,loss,0.43563694033824224,0.427878608166332,-0.017809169639944722,training diagnostics only; not a convergence guarantee
+Energy-bounded,2027,energy_gap2_l010,classification_loss,0.3888035583496094,0.38200053438334397,-0.01749732948726823,training diagnostics only; not a convergence guarantee
+Energy-bounded,2027,energy_gap2_l010,detection_loss,0.46833382215298397,0.4587807380061754,-0.02039802315128969,training diagnostics only; not a convergence guarantee
+Energy-bounded,2027,energy_gap2_l010,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,2027,imood_logit_adjust_l050,loss,0.5049338103683901,0.497488610610156,-0.014744902411669147,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,2027,imood_logit_adjust_l050,classification_loss,0.34623264578026786,0.3407163067938576,-0.015932463485581083,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,2027,imood_logit_adjust_l050,detection_loss,0.3174023296715508,0.31354460657482414,-0.012154047831717696,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,2027,imood_logit_adjust_l050,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee
+BinDisc,3407,bindisc_bce,loss,0.45614256512950846,0.44816718721053966,-0.017484397485914127,training diagnostics only; not a convergence guarantee
+BinDisc,3407,bindisc_bce,classification_loss,0.36685908064875805,0.35972427614977665,-0.019448351902218497,training diagnostics only; not a convergence guarantee
+BinDisc,3407,bindisc_bce,detection_loss,0.17856696879360037,0.17688582250349957,-0.009414654353258278,training diagnostics only; not a convergence guarantee
+BinDisc,3407,bindisc_bce,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,3407,bindisc_mlp36,loss,0.4170820638999133,0.40711540446315014,-0.023896159291939334,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,3407,bindisc_mlp36,classification_loss,0.36685908064875805,0.35972427614977665,-0.019448351902218497,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,3407,bindisc_mlp36,detection_loss,0.10044596617490473,0.09478225743476773,-0.056385626579318116,training diagnostics only; not a convergence guarantee
+MLP-BinDisc,3407,bindisc_mlp36,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee
+Energy-bounded,3407,energy_gap2_l010,loss,0.4281995474284803,0.4206664980633158,-0.01759238049270173,training diagnostics only; not a convergence guarantee
+Energy-bounded,3407,energy_gap2_l010,classification_loss,0.38168877890412234,0.37496915646002327,-0.01760497770825742,training diagnostics only; not a convergence guarantee
+Energy-bounded,3407,energy_gap2_l010,detection_loss,0.46510768257396323,0.4569734150674981,-0.017488998378717535,training diagnostics only; not a convergence guarantee
+Energy-bounded,3407,energy_gap2_l010,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,3407,imood_logit_adjust_l050,loss,0.5006826479502127,0.493183620513325,-0.014977606009692113,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,3407,imood_logit_adjust_l050,classification_loss,0.3409964823135188,0.3354599356567356,-0.016236374695774103,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,3407,imood_logit_adjust_l050,detection_loss,0.3193723323143704,0.3154473706870012,-0.012289610683951513,training diagnostics only; not a convergence guarantee
+ImOOD adaptation,3407,imood_logit_adjust_l050,gamma_loss,0.0,0.0,,training diagnostics only; not a convergence guarantee

@@ -1,0 +1,11 @@
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.csv -text
+*.json -text
+*.npz -text
+*.pt -text
+*.gz -text
+*.xlsx -text
