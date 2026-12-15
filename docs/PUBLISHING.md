@@ -1,19 +1,8 @@
-# Private upload and later public release
+# Maintaining the public review repository
 
-## First upload
+The canonical repository is [z1619450772-ship-it/sum-ovr-mineral-ood](https://github.com/z1619450772-ship-it/sum-ovr-mineral-ood). Use an ordinary reviewed commit and fast-forward push to update it. The historical `publish_private.sh` helper is for initial creation only. Do not run it to update an existing repository.
 
-The user-selected target is **private** `z1619450772-ship-it/sum-ovr-mineral-ood`. The local folder and its checksum manifest do not mean the remote exists. No visibility change or public release is authorized by the preparation step.
-
-After package checks pass, authenticate with the official GitHub CLI and use:
-
-```bash
-gh auth login --hostname github.com --web
-bash scripts/publish_private.sh
-```
-
-Do not put tokens/passwords into source files, shell arguments or chat. The upload helper checks the authenticated account, refuses an existing target/origin, stages only curated paths and creates a **private** repository. It never force-pushes, deletes a remote or changes visibility. A genuine local Git author identity is required; no identity is fabricated.
-
-If GitHub CLI is unavailable, create an empty **private** repository through GitHub or GitHub Desktop and upload the extracted folder. Do not use the ZIP as the only repository content. Preserve hidden `.github`, `.gitignore` and `.gitattributes` files. Inspect the staged file list before the first push. Do not upload the parent research workspace.
+Keep the research workspace separate. Only add reviewed paths; never stage local credentials, workspace settings, temporary auth sessions, raw data or draft manuscripts. The 2026-11-30 validation and provenance files document the original preparation, not the current visibility. See the [December snapshot index](../release/research_index.json) for the additional files.
 
 ## Deliberately excluded
 
@@ -21,7 +10,7 @@ Raw photos, feature caches, full DINO weights, optimizer checkpoints, private ID
 
 GitHub warns for regular-Git files above50MiB and blocks files above100MiB; browser uploads have a25MiB limit. This artifact uses a stricter20MiB per-file preparation policy. External base weights should be distributed under upstream terms through an appropriate model/release storage service, not committed with the source. [Official large-file guidance](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
 
-## Before sharing with reviewers or making public
+## Before sharing with reviewers
 
 1. Confirm repository visibility, journal anonymity requirements and actual reviewer access; a private URL is not automatically accessible.
 2. Finalize code/model licensing with the project rights holders. `LICENSE_STATUS.md` is not an open-source license. Do not label the project MIT/Apache without approval.

@@ -1,6 +1,8 @@
 # Results index
 
-All rates/SD/differences in CSV and Excel are fractions in0–1; multiply by100 for percentages or percentage-point differences. The manuscript TeX table displays percentages. Undefined single-seed SD/conditional errors remain blank rather than being replaced by zero.
+In the formal tables, rates are fractions; multiply by 100 for percentages or percentage-point differences. The manuscript TeX table displays percentages. Undefined single-seed SD/conditional errors remain blank rather than being replaced by zero.
+
+The December update adds [27 development experiment directories](development/) and [four figure/diagnostic tables](diagnostics/). See the [experiment map](../docs/EXPERIMENTS.md) for provenance, measurement units and the distinction between development and formal comparisons. Logits, counts and coefficients are not percentages.
 
 |File|Scope|
 |---|---|

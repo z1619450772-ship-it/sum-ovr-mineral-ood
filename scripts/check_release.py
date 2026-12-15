@@ -33,7 +33,7 @@ def scan():
             findings.append((str(rel),'unreviewed image/paper/manuscript'))
         if p.suffix=='.pt' and rel.parts[:2]!=('checkpoints','adapters'):findings.append((str(rel),'unapproved checkpoint'))
         if p.suffix=='.npz' and rel.parts[:2]!=('results','scores'):findings.append((str(rel),'unapproved numeric cache'))
-        if p.suffix in ('.py','.md','.json','.toml','.txt','.csv','.yml','.cff') or p.name in ('.gitignore','.gitattributes'):
+        if p.suffix in ('.py','.sh','.md','.json','.toml','.txt','.csv','.yml','.cff','.tex') or p.name in ('.gitignore','.gitattributes'):
             text=p.read_text(encoding='utf-8-sig')
             if any(pattern.search(text) for pattern in PATTERNS):findings.append((str(rel),'possible secret/private host path; content withheld'))
             if '\ufffd' in text:findings.append((str(rel),'replacement character'))

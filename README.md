@@ -4,7 +4,9 @@
 
 Input: a macroscopic RGB mineral photograph. Output: one of **36 known catalog labels**, or **unknown**. Sum-OvR separates candidate naming from known-class support: a frozen last-layer Teacher names a candidate, while a multi-layer category-support head decides whether to accept it.
 
-This is a **private review-package preparation**. The repository has not been declared a published paper or a complete reproduction of every compared method. See [release status and licensing](LICENSE_STATUS.md) before changing visibility.
+This public research artifact contains code, project-trained weights and numerical evidence, not the original photographs. It does not imply paper acceptance or a license grant. See [licensing](LICENSE_STATUS.md).
+
+**December 2026 update:** [experiment map](docs/EXPERIMENTS.md) · [development tables](results/development/) · [20 comparison heads](checkpoints/controls_index.json) · [training and evaluation sources](reference/original/). The original formal scores, thresholds and two main adapters are unchanged.
 
 ## Main results
 
@@ -80,7 +82,7 @@ results/metrics/   All original and appended metric records
 results/tables/    Manuscript-ready tables, development and budget results
 results/scores/    Numeric per-image score evidence; not feature caches
 docs/              Reviewer guide, method, protocol, limitations, publication checklist
-reference/         Focused original research-source snapshots and implementation map
+reference/         Historical research code, protocols and analysis snapshots
 release/           Source provenance and package checksums
 ```
 

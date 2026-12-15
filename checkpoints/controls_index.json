@@ -1,0 +1,354 @@
+[
+  {
+    "teacher_seed": 2027,
+    "method": "equal_sum",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_sum"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/equal_sum.pt",
+    "sha256": "ea2560ff845b4367af72b0cea31dece1770401ecbbc26b08e3683d3beebab103",
+    "source_sha256": "9da506b7ec3e34ada52bafc148769c13e188717c7750498b43b985df5bf8f460"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "equal_uniform_only_uni100",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_uniform_only_uni100"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/equal_uniform_only_uni100.pt",
+    "sha256": "b294391663c108fd778b0f86ac44df4f0583e23b1b1dc88a6f5d2a5561414d57",
+    "source_sha256": "788cf2b2ccfa274e028cb3f0dff65feef5511c7326ceacdee28a1f09d12e46ff"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "last_sum",
+    "route": "last",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "last_sum"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/last_sum.pt",
+    "sha256": "8c88a768f2fa78353880c47073a8b050a6ca1ba398fe04db79c5dac2d34f3736",
+    "source_sha256": "0f0c8625717ffc5e5aeac88414d161b92bbf59887cb737487a70974d5c88feaa"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "last_complete_uni100",
+    "route": "last",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "last_complete_uni100"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/last_complete_uni100.pt",
+    "sha256": "7c94fa53f790e1359b8d25a740bf4e4ad333f08326e2a0b4e3740363b595ed56",
+    "source_sha256": "b49d718a9997d10c90dd526fc0e95bf2eb5e4510e5ee18aea807efe53e2935f2"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "equal_oe_uni100",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_oe_uni100_msp",
+      "equal_oe_uni100_energy"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/equal_oe_uni100.pt",
+    "sha256": "aab6d240152fdabdc5f1d3a858c98d98d92174ea04b775f69f5bdd3019307512",
+    "source_sha256": "58e7b9b30c38a9cbb5ddc22b70733c326d2cb9a8cd6a7c4e7f6ec5e9d6eb9da8"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "equal_idonly",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_idonly"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/equal_idonly.pt",
+    "sha256": "9f1cdc62d8f064a51f23a099d59419770435103061095985624f0cd2c4715e9f",
+    "source_sha256": "842bc1cc51f886cfd78e13d1635741cc9db914a3ee36c2102c0c80dd446e1d52"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "equal_sum",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_sum"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/equal_sum.pt",
+    "sha256": "595c93e5b895b05abcb3f5e9a14bd2c37d2637ff1bb835f00924623f3bb10d42",
+    "source_sha256": "622ed26c3a5b0b95c01536c94d7e23709ad4a6fd0dae19a6713b163a93b3fd27"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "equal_uniform_only_uni100",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_uniform_only_uni100"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/equal_uniform_only_uni100.pt",
+    "sha256": "7b0e75f67499f949c10f3ada92500d26732b1139108b882936e8902fc80662d5",
+    "source_sha256": "8a5634d1f886bed3b406ccb99c949f4911e2a695bab749fc3d301b82a8e8e322"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "last_sum",
+    "route": "last",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "last_sum"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/last_sum.pt",
+    "sha256": "ff76a72e06e082ccef8bc17de47ca0d6398e32f58e60c59bcd44cc7b0c02f423",
+    "source_sha256": "80fe2e048a8ce1d774553368becd44bdeef78516df0318a075a9eec8bc0d13a2"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "last_complete_uni100",
+    "route": "last",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "last_complete_uni100"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/last_complete_uni100.pt",
+    "sha256": "ee88fe734b4665404a4e376d550ef9e61c022f929968f216dce64edee1f3142b",
+    "source_sha256": "7088de53a34d27e973558524a43c6ecd6d9ec667dad3aefe05096c3346dffca5"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "equal_oe_uni100",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_oe_uni100_msp",
+      "equal_oe_uni100_energy"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/equal_oe_uni100.pt",
+    "sha256": "1bb4b403c7f9b3ecd66b3caafe06cf791b1413a6327e182920a0f5f4170efc18",
+    "source_sha256": "600371fb9996c307a778790d6f286e7a7ba3ee9792932c0d244e92bfd90daf7f"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "equal_idonly",
+    "route": "equal",
+    "epochs": 50,
+    "arm": null,
+    "threshold_group": "original",
+    "score_keys": [
+      "equal_idonly"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/equal_idonly.pt",
+    "sha256": "cfbd5d8d62989fd28a71afab90713d0de1dfd64b4af87695aa9bd6e64ea1c4ae",
+    "source_sha256": "6cbf85910a95d954838bd41e545f40c636cdaf1c6761eb14967fa19efcba6426"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "bindisc_bce",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "bindisc_bce",
+      "family": "binary",
+      "coefficient": 0.5,
+      "gap": 1.0,
+      "logit_adjust": false,
+      "balanced_binary": false,
+      "hidden_binary": false
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_bindisc_bce",
+      "strong_bindisc_bce_prior_norm"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/bindisc_bce.pt",
+    "sha256": "d9432ac95f0dd63962b9f12fcf2859dcc44f7ce57cf1c680fcd7b279c3818a62",
+    "source_sha256": "15a2feac9968d2cfc558d2de7396ab6807c691a4cbdd40a31ad5248c189b932b"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "bindisc_mlp36",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "bindisc_mlp36",
+      "family": "binary",
+      "coefficient": 0.5,
+      "gap": 1.0,
+      "logit_adjust": false,
+      "balanced_binary": false,
+      "hidden_binary": true
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_bindisc_mlp36",
+      "strong_bindisc_mlp36_prior_norm"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/bindisc_mlp36.pt",
+    "sha256": "1c02340e9ae56cc9166d7a26523ae7a59b8718f074d2de6435703f155ec02c7d",
+    "source_sha256": "500f1d39acfe333e7f7811216baa9e0711455e8a5dce653010adedd163cba1af"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "energy_gap2_l010",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "energy_gap2_l010",
+      "family": "energy",
+      "coefficient": 0.1,
+      "gap": 2.0,
+      "logit_adjust": false,
+      "balanced_binary": false,
+      "hidden_binary": false
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_energy_gap2_l010",
+      "strong_energy_gap2_l010_prior_norm"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/energy_gap2_l010.pt",
+    "sha256": "cd2bfe0dd8225b9d76bdf8508acaef75873e103dbd2b9df8ac0738310368ed22",
+    "source_sha256": "19f73ba41f5fa9d63025c623d6e03995eae269e65b9f3ebccb77339f12f5a3b1"
+  },
+  {
+    "teacher_seed": 2027,
+    "method": "imood_logit_adjust_l050",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "imood_logit_adjust_l050",
+      "family": "imood",
+      "coefficient": 0.5,
+      "gap": 1.0,
+      "logit_adjust": true,
+      "balanced_binary": false,
+      "hidden_binary": false
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_imood_logit_adjust_l050"
+    ],
+    "file": "checkpoints/adapters/controls/seed2027/imood_logit_adjust_l050.pt",
+    "sha256": "1697c476f2680cdb4668a65596b3b32e3aa2b22e257d81d0d9b528d54f86662b",
+    "source_sha256": "ca4d16ac83b257b171e7b7d55e167eaa4a9a51b1503a4832ff2a608a58dadfb0"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "bindisc_bce",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "bindisc_bce",
+      "family": "binary",
+      "coefficient": 0.5,
+      "gap": 1.0,
+      "logit_adjust": false,
+      "balanced_binary": false,
+      "hidden_binary": false
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_bindisc_bce",
+      "strong_bindisc_bce_prior_norm"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/bindisc_bce.pt",
+    "sha256": "b22fd7a97057339d406966243fa74395fcd45134c91f968b326a1ae283862b88",
+    "source_sha256": "2f7dc7eb2b3fc3b638d365dd04292d53c8c8865dd91b722c66ffaf388af6e11d"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "bindisc_mlp36",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "bindisc_mlp36",
+      "family": "binary",
+      "coefficient": 0.5,
+      "gap": 1.0,
+      "logit_adjust": false,
+      "balanced_binary": false,
+      "hidden_binary": true
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_bindisc_mlp36",
+      "strong_bindisc_mlp36_prior_norm"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/bindisc_mlp36.pt",
+    "sha256": "34f70c3f56e947b5ecbefb4b60114835940f2c8914d2d74949a92057783b275f",
+    "source_sha256": "615f5b5c4146e3ce33d718ceeea72073c958252365200f3c944b17c64d889458"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "energy_gap2_l010",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "energy_gap2_l010",
+      "family": "energy",
+      "coefficient": 0.1,
+      "gap": 2.0,
+      "logit_adjust": false,
+      "balanced_binary": false,
+      "hidden_binary": false
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_energy_gap2_l010",
+      "strong_energy_gap2_l010_prior_norm"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/energy_gap2_l010.pt",
+    "sha256": "fc88e1de902dc2df1d6eee909ad250e59a1a3d48f1352c53788eab7a02500424",
+    "source_sha256": "fe5b52c631bc53e77a1ddb946d246c604a85253ca18ff27d6518c82757fb025f"
+  },
+  {
+    "teacher_seed": 3407,
+    "method": "imood_logit_adjust_l050",
+    "route": "equal",
+    "epochs": 50,
+    "arm": {
+      "name": "imood_logit_adjust_l050",
+      "family": "imood",
+      "coefficient": 0.5,
+      "gap": 1.0,
+      "logit_adjust": true,
+      "balanced_binary": false,
+      "hidden_binary": false
+    },
+    "threshold_group": "append",
+    "score_keys": [
+      "strong_imood_logit_adjust_l050"
+    ],
+    "file": "checkpoints/adapters/controls/seed3407/imood_logit_adjust_l050.pt",
+    "sha256": "c418c1d75bbbe341d5354edf3cb033d88b68433acf3a266a2dd58635353e20dc",
+    "source_sha256": "1cbbe917459d9c35ee3b5c8dba9ce4d2b9247de0c79471af4a738ef5e576242e"
+  }
+]

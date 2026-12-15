@@ -1,5 +1,7 @@
 # Reviewer guide
 
+See the [experiment map](EXPERIMENTS.md) for links to paired ablations, training budgets, control weights and plotting commands. The December supplement leaves the original test scores intact.
+
 ## Suggested review order
 
 1. Read the main table in the README and the full 15-row `results/tables/main_comparison.csv`. Inspect `all_methods_original.csv` for all 29 detector/score definitions, including controls and domain-system variants.

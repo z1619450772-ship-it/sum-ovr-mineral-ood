@@ -1,6 +1,6 @@
 # Research implementation provenance
 
-`original/` contains a small whitelist of source snapshots from the frozen research implementation, not all historical experiments. Their original project-relative paths andSHA-256 values are recorded in `release/source_provenance.json`.
+`original/` preserves research sources in their original directory structure. The initial method subset below is recorded in `release/source_provenance.json`; the expanded snapshot and development tables are indexed in [research_index.json](../release/research_index.json). Python and shell snapshots retain source bytes. Historical documentation uses placeholders for absolute workspace paths. See the [experiment map](../docs/EXPERIMENTS.md) before interpreting earlier configurations. Historical scripts require local data, caches, manifests and run locks that are not bundled here.
 
 |Research source|Portable implementation/use|
 |---|---|
