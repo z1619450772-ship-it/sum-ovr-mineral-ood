@@ -2,7 +2,7 @@
 
 In the formal tables, rates are fractions; multiply by 100 for percentages or percentage-point differences. The manuscript TeX table displays percentages. Undefined single-seed SD/conditional errors remain blank rather than being replaced by zero.
 
-The December update adds [27 development experiment directories](development/) and [four figure/diagnostic tables](diagnostics/). See the [experiment map](../docs/EXPERIMENTS.md) for provenance, measurement units and the distinction between development and formal comparisons. Logits, counts and coefficients are not percentages.
+The December update adds [28 development experiment directories](development/) and [four figure/diagnostic tables](diagnostics/). See the [experiment map](../docs/EXPERIMENTS.md) for provenance, measurement units and the distinction between development and formal comparisons. Logits, counts and coefficients are not percentages. The [layer-weight comparison](development/layer_weight_dev_v1/) reports rates as fractions and paired differences in percentage points.
 
 |File|Scope|
 |---|---|

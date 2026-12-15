@@ -42,7 +42,7 @@ def test_final_comparison_weights():
 
 def test_research_snapshot():
     index = read("release/research_index.json")
-    assert len(index["development"]) == 27
+    assert len(index["development"]) == 28
     for r in index["files"]:
         path = ROOT/r["path"]
         assert hashlib.sha256(path.read_bytes()).hexdigest() == r["sha256"]

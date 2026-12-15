@@ -45,6 +45,10 @@
       "run": "d4ac97f16e118aa9",
       "completion_sha256": "c86b77b149b2ffbd2850c48b859f47089f7f39eab1944b02ad68b512624954ef"
     },
+    "layer_weight_dev_v1": {
+      "run": "run_57920d24ac625be1",
+      "completion_sha256": "20fa803226b189c8e24cdcbf81ac9ffd5680adbcddf994e132a789d751c7f377"
+    },
     "matched_ablation_dev_v1": {
       "run": "11a97e145d3662e6",
       "completion_sha256": "22c190aa140e1351b91473235b926bbe37737e42b49c76797f9762a27ea949b1"
@@ -2414,6 +2418,84 @@
       "source": "mineral_ftof/results/layer_ablation_v1/d4ac97f16e118aa9/summary_aggregate.csv",
       "input_sha256": "1a60891f51e6646bff6d40cbabfc638222c93c154cb867b792b66bb7aa5c9436",
       "sha256": "1a60891f51e6646bff6d40cbabfc638222c93c154cb867b792b66bb7aa5c9436"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed2027/fold1/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed2027/fold1/learned/weights.csv",
+      "input_sha256": "d700decef880243e8089803d680f6f0b5cef523d09e295e132ff112b24ff8b29",
+      "sha256": "d700decef880243e8089803d680f6f0b5cef523d09e295e132ff112b24ff8b29"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed2027/fold2/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed2027/fold2/learned/weights.csv",
+      "input_sha256": "56a7e66887f2f8be9270d1e285043bbf7c9453540b715d08c4870d86bef7fb06",
+      "sha256": "56a7e66887f2f8be9270d1e285043bbf7c9453540b715d08c4870d86bef7fb06"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed2027/fold3/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed2027/fold3/learned/weights.csv",
+      "input_sha256": "0630459b42736f3c938992ebd3cb58c0f8a9f648abfda88a712072b9c2150c91",
+      "sha256": "0630459b42736f3c938992ebd3cb58c0f8a9f648abfda88a712072b9c2150c91"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed2027/fold4/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed2027/fold4/learned/weights.csv",
+      "input_sha256": "c592cad2aac068eca8709591bed34fc85b91133d6c46be276ca5375c0e1f0a29",
+      "sha256": "c592cad2aac068eca8709591bed34fc85b91133d6c46be276ca5375c0e1f0a29"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed2027/fold5/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed2027/fold5/learned/weights.csv",
+      "input_sha256": "a6d41a4bb94452febc30d18b6aa6d0c1b6c152ea97cd83bfeebf39c911cb9efc",
+      "sha256": "a6d41a4bb94452febc30d18b6aa6d0c1b6c152ea97cd83bfeebf39c911cb9efc"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed3407/fold1/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed3407/fold1/learned/weights.csv",
+      "input_sha256": "fc4f95fe5d783d31dfdb01e4f015419dd47eeb5f8ca42d283707dfd15bebf439",
+      "sha256": "fc4f95fe5d783d31dfdb01e4f015419dd47eeb5f8ca42d283707dfd15bebf439"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed3407/fold2/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed3407/fold2/learned/weights.csv",
+      "input_sha256": "599448ba9f8fa1fac8055d215a5858c7285b775b11af7361af862004cd8392d3",
+      "sha256": "599448ba9f8fa1fac8055d215a5858c7285b775b11af7361af862004cd8392d3"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed3407/fold3/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed3407/fold3/learned/weights.csv",
+      "input_sha256": "c8cf77be3e415f540236fc19b39c59bade911bca00bc8c1bf9a0cf6c0735af09",
+      "sha256": "c8cf77be3e415f540236fc19b39c59bade911bca00bc8c1bf9a0cf6c0735af09"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed3407/fold4/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed3407/fold4/learned/weights.csv",
+      "input_sha256": "21b3c344d4032a8436edfeb5948af4b358f31d9c2bafb56ac42769eae11fa7b1",
+      "sha256": "21b3c344d4032a8436edfeb5948af4b358f31d9c2bafb56ac42769eae11fa7b1"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/seed3407/fold5/learned/weights.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/seed3407/fold5/learned/weights.csv",
+      "input_sha256": "654358e29f80afe4d6e88312d43899f3c975214cb2de70da22cb71f7f64e47c6",
+      "sha256": "654358e29f80afe4d6e88312d43899f3c975214cb2de70da22cb71f7f64e47c6"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/cells.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/cells.csv",
+      "input_sha256": "1ff3c94a9f675ac9235315304f1a5652a71e4c2049523d110c79da80a92b88d3",
+      "sha256": "1ff3c94a9f675ac9235315304f1a5652a71e4c2049523d110c79da80a92b88d3"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/paired_delta_pp.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/paired_delta_pp.csv",
+      "input_sha256": "c3deb2c1aad3d5987c0984b6c2b403d293a691e9c230732fcda7fcf8e262c91c",
+      "sha256": "c3deb2c1aad3d5987c0984b6c2b403d293a691e9c230732fcda7fcf8e262c91c"
+    },
+    {
+      "path": "results/development/layer_weight_dev_v1/summary.csv",
+      "source": "mineral_ftof/results/layer_weight_dev_v1/run_57920d24ac625be1/summary.csv",
+      "input_sha256": "5d79b047618253c32199eeb057d69227ed2bdd756677373523e416cd36b06ec4",
+      "sha256": "5d79b047618253c32199eeb057d69227ed2bdd756677373523e416cd36b06ec4"
     },
     {
       "path": "results/development/matched_ablation_dev_v1/ablation_effects.csv",
