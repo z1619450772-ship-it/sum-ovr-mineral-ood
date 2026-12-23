@@ -1,0 +1,7 @@
+﻿method,macro_far_mean,macro_far_sd,macro_auroc_mean,macro_auroc_sd,oscr_v2_mean,oscr_v2_sd,id_acceptance_mean,id_acceptance_sd,tail_correct_accepted_mean,tail_correct_accepted_sd
+equal_idonly,79.22,1.58,79.03,0.79,69.15,0.42,94.79,0.00,76.09,0.43
+equal_uniform_only_uni100,80.81,0.45,79.56,0.59,70.49,0.01,94.49,0.23,74.93,0.08
+equal_sum,29.89,0.14,93.07,0.30,79.85,0.08,94.54,0.20,75.43,0.04
+last_sum,53.43,0.64,86.54,0.75,76.36,0.28,94.91,0.29,74.55,0.17
+last_complete_uni100,35.46,1.12,91.59,0.41,78.74,0.22,94.53,0.18,75.39,0.26
+equal_complete_uni100,18.92,0.51,95.53,0.16,81.24,0.02,94.69,0.05,74.37,0.23

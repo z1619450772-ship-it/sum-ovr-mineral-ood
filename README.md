@@ -8,6 +8,8 @@ This public research artifact contains code, project-trained weights and numeric
 
 **December 2026 update:** [experiment map](docs/EXPERIMENTS.md) · [development tables](results/development/) · [20 comparison heads](checkpoints/controls_index.json) · [training and evaluation sources](reference/original/). The original formal scores, thresholds and two main adapters are unchanged.
 
+**Paper replay:** [Tables 1–6, diagnostics and plotting instructions](results/paper/README.md). Run `python scripts/paper_tables.py --check` to reconstruct the tables from this checkout without photographs or a GPU.
+
 ## Main results
 
 Original v23 cohort; mean across two existing DINOv2/LoRA Teacher seeds. All values below are percentages. Fixed thresholds are fitted on Threshold-ID, not optimized using test OOD.

@@ -1,0 +1,7 @@
+﻿role,labels,photographs
+train_id,36,90770
+calibration_id,36,5698
+threshold_id,36,5609
+test_id,36,11492
+train_aux,10,21489
+ood_test,15,32579

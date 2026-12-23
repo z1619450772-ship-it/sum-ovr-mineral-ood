@@ -1,0 +1,6 @@
+﻿method,macro_far_50,macro_far_at_id95_roc_50,id_acceptance_50,macro_far_75,macro_far_at_id95_roc_75,id_acceptance_75,macro_far_100,macro_far_at_id95_roc_100,id_acceptance_100
+bindisc_bce,18.77,18.99,94.97,18.95,18.99,95.01,19.14,19.11,95.03
+bindisc_mlp36,20.52,20.66,94.80,20.57,20.95,94.81,20.59,20.98,94.91
+energy_gap2_l010,19.32,22.03,93.40,19.73,23.13,93.00,18.77,22.26,92.95
+imood_logit_adjust_l050,18.63,18.88,94.89,18.72,18.80,95.02,18.98,18.98,95.06
+sum_ovr,14.29,16.42,93.81,14.75,16.49,93.87,14.49,16.13,93.95

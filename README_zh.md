@@ -1,5 +1,7 @@
 # Sum-OvR 矿物照片开放集识别：审稿复核包
 
+**最新论文结果**：[表 1–6、补充分析和绘图说明](results/paper/README.md)。运行 `python scripts/paper_tables.py --check` 可在 CPU 上重建并核对 14 份表格，无需原始照片。
+
 这里公开的是研究代码、模型参数和数值证据，不含原始照片。首次阅读建议从[实验索引](docs/EXPERIMENTS.md)开始。正式测试结果与开发实验分开保存。
 
 2026 年 12 月更新：补充[训练与评估源码](reference/original/)、[开发实验表](results/development/)、[机制诊断底表](results/diagnostics/)和[20 个对照检测头](checkpoints/controls_index.json)。原有两套主模型、正式阈值和分数保持不变。
